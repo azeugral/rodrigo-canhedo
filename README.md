@@ -41,3 +41,7 @@ Publicado em: https://azeugral.github.io/rodrigo-canhedo/ (prévia com `noindex`
 
 ---
 Site por L R G Z · lrgz.com.br
+
+## Painel do cliente (/admin)
+
+O Rodrigo edita textos e fotos em rodrigocanhedo.com.br/admin (Hub LRGZ, site `canhedo`). Antes de mexer no site: `git pull`, porque ele pode ter publicado. Não rodar `tools/montar.py` de novo: ele sobrescreve as tatuagens e os pares que o Rodrigo editou.
