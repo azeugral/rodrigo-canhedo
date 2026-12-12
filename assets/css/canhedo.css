@@ -516,3 +516,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 
 .destaque { display: inline-block; margin-top: 10px; font-weight: 800; color: var(--tinta); opacity: 1; }
+
+/* editor do cliente: rótulos marcados como <strong> mantêm o peso da linha; detalhe vazio some */
+.fora strong, .estrada strong { font-weight: inherit; }
+.item .preco small:empty, .agenda .etiqueta:empty { display: none; }

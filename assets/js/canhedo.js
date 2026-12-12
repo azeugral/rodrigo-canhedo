@@ -128,7 +128,7 @@
   document.addEventListener('click', e => {
     const img = e.target.closest('img[data-zoom]'); if (!img) return;
     const grupo = $$('img[data-zoom]', img.closest('section') || document);
-    const itens = grupo.map(g => ({ src: g.dataset.grande || g.currentSrc || g.src, alt: g.alt, leg: (g.closest('figure') && $('figcaption', g.closest('figure'))) ? $('figcaption', g.closest('figure')).textContent : '' }));
+    const itens = grupo.map(g => ({ src: g.dataset.full || g.dataset.grande || g.currentSrc || g.src, alt: g.alt, leg: (g.closest('figure') && $('figcaption', g.closest('figure'))) ? $('figcaption', g.closest('figure')).textContent : '' }));
     abrirLuz(itens, grupo.indexOf(img));
   });
 
@@ -178,6 +178,7 @@
   });
 
   /* do papel pra pele */
+  $$('.par').forEach(p => { const n = ($('.par-leg b', p) || {}).textContent || ''; p.setAttribute('aria-label', `${n}: alternar entre tatuagem e flash`); const fl = $('.par-papel', p); if (fl && n) fl.alt = `Flash de ${n.toLowerCase()} que deu origem à tatuagem`; });
   $$('.par').forEach(p => p.addEventListener('click', () => p.setAttribute('aria-pressed', p.getAttribute('aria-pressed') !== 'true')));
 
   /* loja: pedido pelo WhatsApp */
