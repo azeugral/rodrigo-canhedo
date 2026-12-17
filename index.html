@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fontes/ultra-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fontes.css?v=1">
-<link rel="stylesheet" href="assets/css/canhedo.css?v=10">
+<link rel="stylesheet" href="assets/css/canhedo.css?v=11">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TattooParlor","url":"https://rodrigocanhedo.com.br/","image":"https://rodrigocanhedo.com.br/og.jpg","name":"Rodrigo Canhedo Tattoo","description":"Tatuagem tradicional americana e flash pintado à mão.","address":{"@type":"PostalAddress","addressLocality":"Águas Claras","addressRegion":"DF","addressCountry":"BR"},"telephone":"+55 61 99120-7679","sameAs":["https://www.instagram.com/rodrigo.canhedo/","https://www.tiktok.com/@rodrigo.canhedo","https://www.pinterest.com/RodrigoCanhedoTattoo/","https://youtube.com/@rodrigo.canhedo"]}</script>
 </head>
 <body>
@@ -94,7 +94,7 @@
       <figcaption data-ed="Legenda da foto">As 53 folhas de 2025, no chão do estúdio.</figcaption>
     </figure>
     <div class="sobre-txt">
-      <p class="faixa revela"><span>Sobre</span></p>
+      <p class="faixa revela"><span data-ed="Frase pequena acima do título">Sobre</span></p>
       <h2 class="titulo revela" data-ed="Título">Quem pinta e tatua</h2>
       <p class="revela" data-ed="Texto">Meu nome é Rodrigo Canhedo, nasci e cresci em Brasília e tatuo desde 2017. Antes disso eu fazia faculdade de Engenharia Florestal na UnB, mas não me via exercendo a profissão. Eu já pintava alguns flashes, mas não sabia muito bem o que estava fazendo. Aí, um belo dia, resolvi largar a faculdade e me jogar na tatuagem. Em outubro de 2017 pedi meu aprendizado no Space Monkey Tattoo e é onde eu trabalho até hoje.</p>
       <p class="revela" data-ed="Texto">O estilo que eu mais estudo e ao qual me dedico é o old school, também conhecido como tradicional americano. Gosto de estudar a história da tatuagem e de manter um pouco dessa história viva, pintando releituras de designs clássicos com a minha visão. Mas não sou descolado demais pra sua ideia: trato todas as tatuagens com o mesmo respeito e dedicação.</p>
@@ -127,7 +127,7 @@
 
 <section class="secao parede" id="catalogo" data-ed-secao="Catálogo (textos)">
   <div class="cab">
-    <p class="faixa revela"><span>Flash pronto pra pele</span></p>
+    <p class="faixa revela"><span data-ed="Frase pequena acima do título">Flash pronto pra pele</span></p>
     <h2 class="titulo claro revela" data-ed="Título">O catálogo</h2>
     <p class="cab-txt revela" data-ed="Texto">Aqui você encontra meu catálogo digital, com fotos das folhas de flash pintadas à mão e alguns flashes em pintura digital. Cada folha tem um tema e desenhos em posições diferentes pra facilitar a sua escolha. Tem desenhos coloridos e em preto e cinza pra você ter uma ideia de como seria cada versão, mas todos podem ser feitos coloridos ou em preto e cinza.</p>
   </div>
@@ -147,13 +147,279 @@
     <button class="btn btn-claro" type="button" id="mais" hidden><span>Mostrar mais flashes</span></button>
     <a class="link claro" href="https://www.pinterest.com/RodrigoCanhedoTattoo/" target="_blank" rel="noopener">Catálogo digital no Pinterest</a>
   </div>
+  <!-- Flashes: o mural é montado pelo canhedo.js a partir destas listas (editáveis no /admin). Flash novo entra no topo. -->
+  <div id="flashes" hidden>
+    <div data-ed-secao="Catálogo: pintados à mão" data-pasta-flashes="maos">
+      <p data-ed="Frase da pasta">Folhas de flash pintadas à mão.</p>
+      <div data-ed-lista="Flashes" data-ed-alt="Flash tradicional {Código} pintado por Rodrigo Canhedo">
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-001-560.webp" data-full="assets/catalogo/M-001-1600.webp" width="560" height="397" alt="Flash tradicional M-001 pintado por Rodrigo Canhedo"><b data-ed="Código">M-001</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-002-560.webp" data-full="assets/catalogo/M-002-1600.webp" width="560" height="390" alt="Flash tradicional M-002 pintado por Rodrigo Canhedo"><b data-ed="Código">M-002</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-003-560.webp" data-full="assets/catalogo/M-003-1600.webp" width="560" height="360" alt="Flash tradicional M-003 pintado por Rodrigo Canhedo"><b data-ed="Código">M-003</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-004-560.webp" data-full="assets/catalogo/M-004-1600.webp" width="560" height="368" alt="Flash tradicional M-004 pintado por Rodrigo Canhedo"><b data-ed="Código">M-004</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-005-560.webp" data-full="assets/catalogo/M-005-1600.webp" width="560" height="367" alt="Flash tradicional M-005 pintado por Rodrigo Canhedo"><b data-ed="Código">M-005</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-006-560.webp" data-full="assets/catalogo/M-006-1600.webp" width="560" height="365" alt="Flash tradicional M-006 pintado por Rodrigo Canhedo"><b data-ed="Código">M-006</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-007-560.webp" data-full="assets/catalogo/M-007-1600.webp" width="560" height="404" alt="Flash tradicional M-007 pintado por Rodrigo Canhedo"><b data-ed="Código">M-007</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-008-560.webp" data-full="assets/catalogo/M-008-1600.webp" width="560" height="371" alt="Flash tradicional M-008 pintado por Rodrigo Canhedo"><b data-ed="Código">M-008</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-009-560.webp" data-full="assets/catalogo/M-009-1600.webp" width="560" height="389" alt="Flash tradicional M-009 pintado por Rodrigo Canhedo"><b data-ed="Código">M-009</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-010-560.webp" data-full="assets/catalogo/M-010-1600.webp" width="560" height="396" alt="Flash tradicional M-010 pintado por Rodrigo Canhedo"><b data-ed="Código">M-010</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-011-560.webp" data-full="assets/catalogo/M-011-1600.webp" width="560" height="392" alt="Flash tradicional M-011 pintado por Rodrigo Canhedo"><b data-ed="Código">M-011</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-012-560.webp" data-full="assets/catalogo/M-012-1600.webp" width="560" height="361" alt="Flash tradicional M-012 pintado por Rodrigo Canhedo"><b data-ed="Código">M-012</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-013-560.webp" data-full="assets/catalogo/M-013-1600.webp" width="560" height="386" alt="Flash tradicional M-013 pintado por Rodrigo Canhedo"><b data-ed="Código">M-013</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-014-560.webp" data-full="assets/catalogo/M-014-1600.webp" width="560" height="402" alt="Flash tradicional M-014 pintado por Rodrigo Canhedo"><b data-ed="Código">M-014</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-015-560.webp" data-full="assets/catalogo/M-015-1600.webp" width="560" height="560" alt="Flash tradicional M-015 pintado por Rodrigo Canhedo"><b data-ed="Código">M-015</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-016-560.webp" data-full="assets/catalogo/M-016-1600.webp" width="560" height="373" alt="Flash tradicional M-016 pintado por Rodrigo Canhedo"><b data-ed="Código">M-016</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-017-560.webp" data-full="assets/catalogo/M-017-1600.webp" width="560" height="394" alt="Flash tradicional M-017 pintado por Rodrigo Canhedo"><b data-ed="Código">M-017</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-018-560.webp" data-full="assets/catalogo/M-018-1600.webp" width="560" height="395" alt="Flash tradicional M-018 pintado por Rodrigo Canhedo"><b data-ed="Código">M-018</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-019-560.webp" data-full="assets/catalogo/M-019-1600.webp" width="560" height="393" alt="Flash tradicional M-019 pintado por Rodrigo Canhedo"><b data-ed="Código">M-019</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-020-560.webp" data-full="assets/catalogo/M-020-1600.webp" width="560" height="560" alt="Flash tradicional M-020 pintado por Rodrigo Canhedo"><b data-ed="Código">M-020</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-021-560.webp" data-full="assets/catalogo/M-021-1600.webp" width="560" height="396" alt="Flash tradicional M-021 pintado por Rodrigo Canhedo"><b data-ed="Código">M-021</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-022-560.webp" data-full="assets/catalogo/M-022-1600.webp" width="560" height="392" alt="Flash tradicional M-022 pintado por Rodrigo Canhedo"><b data-ed="Código">M-022</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-023-560.webp" data-full="assets/catalogo/M-023-1600.webp" width="560" height="397" alt="Flash tradicional M-023 pintado por Rodrigo Canhedo"><b data-ed="Código">M-023</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-024-560.webp" data-full="assets/catalogo/M-024-1600.webp" width="560" height="391" alt="Flash tradicional M-024 pintado por Rodrigo Canhedo"><b data-ed="Código">M-024</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-025-560.webp" data-full="assets/catalogo/M-025-1600.webp" width="560" height="393" alt="Flash tradicional M-025 pintado por Rodrigo Canhedo"><b data-ed="Código">M-025</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-026-560.webp" data-full="assets/catalogo/M-026-1600.webp" width="560" height="384" alt="Flash tradicional M-026 pintado por Rodrigo Canhedo"><b data-ed="Código">M-026</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-027-560.webp" data-full="assets/catalogo/M-027-1600.webp" width="560" height="393" alt="Flash tradicional M-027 pintado por Rodrigo Canhedo"><b data-ed="Código">M-027</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-028-560.webp" data-full="assets/catalogo/M-028-1600.webp" width="560" height="399" alt="Flash tradicional M-028 pintado por Rodrigo Canhedo"><b data-ed="Código">M-028</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-029-560.webp" data-full="assets/catalogo/M-029-1600.webp" width="560" height="398" alt="Flash tradicional M-029 pintado por Rodrigo Canhedo"><b data-ed="Código">M-029</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-030-560.webp" data-full="assets/catalogo/M-030-1600.webp" width="560" height="420" alt="Flash tradicional M-030 pintado por Rodrigo Canhedo"><b data-ed="Código">M-030</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-031-560.webp" data-full="assets/catalogo/M-031-1600.webp" width="560" height="420" alt="Flash tradicional M-031 pintado por Rodrigo Canhedo"><b data-ed="Código">M-031</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-032-560.webp" data-full="assets/catalogo/M-032-1600.webp" width="560" height="420" alt="Flash tradicional M-032 pintado por Rodrigo Canhedo"><b data-ed="Código">M-032</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-033-560.webp" data-full="assets/catalogo/M-033-1600.webp" width="560" height="404" alt="Flash tradicional M-033 pintado por Rodrigo Canhedo"><b data-ed="Código">M-033</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-034-560.webp" data-full="assets/catalogo/M-034-1600.webp" width="560" height="393" alt="Flash tradicional M-034 pintado por Rodrigo Canhedo"><b data-ed="Código">M-034</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-035-560.webp" data-full="assets/catalogo/M-035-1600.webp" width="560" height="394" alt="Flash tradicional M-035 pintado por Rodrigo Canhedo"><b data-ed="Código">M-035</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-036-560.webp" data-full="assets/catalogo/M-036-1600.webp" width="560" height="420" alt="Flash tradicional M-036 pintado por Rodrigo Canhedo"><b data-ed="Código">M-036</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-037-560.webp" data-full="assets/catalogo/M-037-1600.webp" width="560" height="420" alt="Flash tradicional M-037 pintado por Rodrigo Canhedo"><b data-ed="Código">M-037</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-038-560.webp" data-full="assets/catalogo/M-038-1600.webp" width="560" height="396" alt="Flash tradicional M-038 pintado por Rodrigo Canhedo"><b data-ed="Código">M-038</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-039-560.webp" data-full="assets/catalogo/M-039-1600.webp" width="560" height="388" alt="Flash tradicional M-039 pintado por Rodrigo Canhedo"><b data-ed="Código">M-039</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-040-560.webp" data-full="assets/catalogo/M-040-1600.webp" width="560" height="357" alt="Flash tradicional M-040 pintado por Rodrigo Canhedo"><b data-ed="Código">M-040</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-041-560.webp" data-full="assets/catalogo/M-041-1600.webp" width="560" height="363" alt="Flash tradicional M-041 pintado por Rodrigo Canhedo"><b data-ed="Código">M-041</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-042-560.webp" data-full="assets/catalogo/M-042-1600.webp" width="560" height="399" alt="Flash tradicional M-042 pintado por Rodrigo Canhedo"><b data-ed="Código">M-042</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-043-560.webp" data-full="assets/catalogo/M-043-1600.webp" width="560" height="425" alt="Flash tradicional M-043 pintado por Rodrigo Canhedo"><b data-ed="Código">M-043</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-044-560.webp" data-full="assets/catalogo/M-044-1600.webp" width="560" height="393" alt="Flash tradicional M-044 pintado por Rodrigo Canhedo"><b data-ed="Código">M-044</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-045-560.webp" data-full="assets/catalogo/M-045-1600.webp" width="560" height="390" alt="Flash tradicional M-045 pintado por Rodrigo Canhedo"><b data-ed="Código">M-045</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-046-560.webp" data-full="assets/catalogo/M-046-1600.webp" width="560" height="399" alt="Flash tradicional M-046 pintado por Rodrigo Canhedo"><b data-ed="Código">M-046</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-047-560.webp" data-full="assets/catalogo/M-047-1600.webp" width="560" height="392" alt="Flash tradicional M-047 pintado por Rodrigo Canhedo"><b data-ed="Código">M-047</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-048-560.webp" data-full="assets/catalogo/M-048-1600.webp" width="560" height="420" alt="Flash tradicional M-048 pintado por Rodrigo Canhedo"><b data-ed="Código">M-048</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-049-560.webp" data-full="assets/catalogo/M-049-1600.webp" width="560" height="420" alt="Flash tradicional M-049 pintado por Rodrigo Canhedo"><b data-ed="Código">M-049</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-050-560.webp" data-full="assets/catalogo/M-050-1600.webp" width="560" height="394" alt="Flash tradicional M-050 pintado por Rodrigo Canhedo"><b data-ed="Código">M-050</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-051-560.webp" data-full="assets/catalogo/M-051-1600.webp" width="560" height="402" alt="Flash tradicional M-051 pintado por Rodrigo Canhedo"><b data-ed="Código">M-051</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-052-560.webp" data-full="assets/catalogo/M-052-1600.webp" width="560" height="386" alt="Flash tradicional M-052 pintado por Rodrigo Canhedo"><b data-ed="Código">M-052</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-053-560.webp" data-full="assets/catalogo/M-053-1600.webp" width="560" height="401" alt="Flash tradicional M-053 pintado por Rodrigo Canhedo"><b data-ed="Código">M-053</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-054-560.webp" data-full="assets/catalogo/M-054-1600.webp" width="560" height="406" alt="Flash tradicional M-054 pintado por Rodrigo Canhedo"><b data-ed="Código">M-054</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-055-560.webp" data-full="assets/catalogo/M-055-1600.webp" width="560" height="387" alt="Flash tradicional M-055 pintado por Rodrigo Canhedo"><b data-ed="Código">M-055</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-056-560.webp" data-full="assets/catalogo/M-056-1600.webp" width="560" height="391" alt="Flash tradicional M-056 pintado por Rodrigo Canhedo"><b data-ed="Código">M-056</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-057-560.webp" data-full="assets/catalogo/M-057-1600.webp" width="560" height="420" alt="Flash tradicional M-057 pintado por Rodrigo Canhedo"><b data-ed="Código">M-057</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-058-560.webp" data-full="assets/catalogo/M-058-1600.webp" width="560" height="420" alt="Flash tradicional M-058 pintado por Rodrigo Canhedo"><b data-ed="Código">M-058</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-059-560.webp" data-full="assets/catalogo/M-059-1600.webp" width="560" height="420" alt="Flash tradicional M-059 pintado por Rodrigo Canhedo"><b data-ed="Código">M-059</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-060-560.webp" data-full="assets/catalogo/M-060-1600.webp" width="560" height="420" alt="Flash tradicional M-060 pintado por Rodrigo Canhedo"><b data-ed="Código">M-060</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-061-560.webp" data-full="assets/catalogo/M-061-1600.webp" width="560" height="382" alt="Flash tradicional M-061 pintado por Rodrigo Canhedo"><b data-ed="Código">M-061</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-062-560.webp" data-full="assets/catalogo/M-062-1600.webp" width="560" height="398" alt="Flash tradicional M-062 pintado por Rodrigo Canhedo"><b data-ed="Código">M-062</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-063-560.webp" data-full="assets/catalogo/M-063-1600.webp" width="560" height="368" alt="Flash tradicional M-063 pintado por Rodrigo Canhedo"><b data-ed="Código">M-063</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-064-560.webp" data-full="assets/catalogo/M-064-1600.webp" width="560" height="380" alt="Flash tradicional M-064 pintado por Rodrigo Canhedo"><b data-ed="Código">M-064</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-065-560.webp" data-full="assets/catalogo/M-065-1600.webp" width="560" height="396" alt="Flash tradicional M-065 pintado por Rodrigo Canhedo"><b data-ed="Código">M-065</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-066-560.webp" data-full="assets/catalogo/M-066-1600.webp" width="560" height="395" alt="Flash tradicional M-066 pintado por Rodrigo Canhedo"><b data-ed="Código">M-066</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-067-560.webp" data-full="assets/catalogo/M-067-1600.webp" width="560" height="400" alt="Flash tradicional M-067 pintado por Rodrigo Canhedo"><b data-ed="Código">M-067</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-068-560.webp" data-full="assets/catalogo/M-068-1600.webp" width="560" height="394" alt="Flash tradicional M-068 pintado por Rodrigo Canhedo"><b data-ed="Código">M-068</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-069-560.webp" data-full="assets/catalogo/M-069-1600.webp" width="560" height="392" alt="Flash tradicional M-069 pintado por Rodrigo Canhedo"><b data-ed="Código">M-069</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-070-560.webp" data-full="assets/catalogo/M-070-1600.webp" width="560" height="420" alt="Flash tradicional M-070 pintado por Rodrigo Canhedo"><b data-ed="Código">M-070</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-071-560.webp" data-full="assets/catalogo/M-071-1600.webp" width="560" height="392" alt="Flash tradicional M-071 pintado por Rodrigo Canhedo"><b data-ed="Código">M-071</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-072-560.webp" data-full="assets/catalogo/M-072-1600.webp" width="560" height="398" alt="Flash tradicional M-072 pintado por Rodrigo Canhedo"><b data-ed="Código">M-072</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-073-560.webp" data-full="assets/catalogo/M-073-1600.webp" width="560" height="385" alt="Flash tradicional M-073 pintado por Rodrigo Canhedo"><b data-ed="Código">M-073</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-074-560.webp" data-full="assets/catalogo/M-074-1600.webp" width="560" height="560" alt="Flash tradicional M-074 pintado por Rodrigo Canhedo"><b data-ed="Código">M-074</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-075-560.webp" data-full="assets/catalogo/M-075-1600.webp" width="560" height="420" alt="Flash tradicional M-075 pintado por Rodrigo Canhedo"><b data-ed="Código">M-075</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-076-560.webp" data-full="assets/catalogo/M-076-1600.webp" width="560" height="420" alt="Flash tradicional M-076 pintado por Rodrigo Canhedo"><b data-ed="Código">M-076</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-077-560.webp" data-full="assets/catalogo/M-077-1600.webp" width="560" height="420" alt="Flash tradicional M-077 pintado por Rodrigo Canhedo"><b data-ed="Código">M-077</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-078-560.webp" data-full="assets/catalogo/M-078-1600.webp" width="560" height="420" alt="Flash tradicional M-078 pintado por Rodrigo Canhedo"><b data-ed="Código">M-078</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-079-560.webp" data-full="assets/catalogo/M-079-1600.webp" width="560" height="388" alt="Flash tradicional M-079 pintado por Rodrigo Canhedo"><b data-ed="Código">M-079</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-080-560.webp" data-full="assets/catalogo/M-080-1600.webp" width="560" height="394" alt="Flash tradicional M-080 pintado por Rodrigo Canhedo"><b data-ed="Código">M-080</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-081-560.webp" data-full="assets/catalogo/M-081-1600.webp" width="560" height="381" alt="Flash tradicional M-081 pintado por Rodrigo Canhedo"><b data-ed="Código">M-081</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-082-560.webp" data-full="assets/catalogo/M-082-1600.webp" width="560" height="409" alt="Flash tradicional M-082 pintado por Rodrigo Canhedo"><b data-ed="Código">M-082</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-083-560.webp" data-full="assets/catalogo/M-083-1600.webp" width="560" height="391" alt="Flash tradicional M-083 pintado por Rodrigo Canhedo"><b data-ed="Código">M-083</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-084-560.webp" data-full="assets/catalogo/M-084-1600.webp" width="560" height="384" alt="Flash tradicional M-084 pintado por Rodrigo Canhedo"><b data-ed="Código">M-084</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-085-560.webp" data-full="assets/catalogo/M-085-1600.webp" width="560" height="407" alt="Flash tradicional M-085 pintado por Rodrigo Canhedo"><b data-ed="Código">M-085</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-086-560.webp" data-full="assets/catalogo/M-086-1600.webp" width="560" height="420" alt="Flash tradicional M-086 pintado por Rodrigo Canhedo"><b data-ed="Código">M-086</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-087-560.webp" data-full="assets/catalogo/M-087-1600.webp" width="560" height="420" alt="Flash tradicional M-087 pintado por Rodrigo Canhedo"><b data-ed="Código">M-087</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-088-560.webp" data-full="assets/catalogo/M-088-1600.webp" width="560" height="420" alt="Flash tradicional M-088 pintado por Rodrigo Canhedo"><b data-ed="Código">M-088</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-089-560.webp" data-full="assets/catalogo/M-089-1600.webp" width="560" height="402" alt="Flash tradicional M-089 pintado por Rodrigo Canhedo"><b data-ed="Código">M-089</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-090-560.webp" data-full="assets/catalogo/M-090-1600.webp" width="560" height="390" alt="Flash tradicional M-090 pintado por Rodrigo Canhedo"><b data-ed="Código">M-090</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-091-560.webp" data-full="assets/catalogo/M-091-1600.webp" width="560" height="383" alt="Flash tradicional M-091 pintado por Rodrigo Canhedo"><b data-ed="Código">M-091</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-092-560.webp" data-full="assets/catalogo/M-092-1600.webp" width="560" height="368" alt="Flash tradicional M-092 pintado por Rodrigo Canhedo"><b data-ed="Código">M-092</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-093-560.webp" data-full="assets/catalogo/M-093-1600.webp" width="560" height="399" alt="Flash tradicional M-093 pintado por Rodrigo Canhedo"><b data-ed="Código">M-093</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-094-560.webp" data-full="assets/catalogo/M-094-1600.webp" width="560" height="420" alt="Flash tradicional M-094 pintado por Rodrigo Canhedo"><b data-ed="Código">M-094</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-095-560.webp" data-full="assets/catalogo/M-095-1600.webp" width="560" height="420" alt="Flash tradicional M-095 pintado por Rodrigo Canhedo"><b data-ed="Código">M-095</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-096-560.webp" data-full="assets/catalogo/M-096-1600.webp" width="560" height="420" alt="Flash tradicional M-096 pintado por Rodrigo Canhedo"><b data-ed="Código">M-096</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-097-560.webp" data-full="assets/catalogo/M-097-1600.webp" width="560" height="420" alt="Flash tradicional M-097 pintado por Rodrigo Canhedo"><b data-ed="Código">M-097</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-098-560.webp" data-full="assets/catalogo/M-098-1600.webp" width="560" height="393" alt="Flash tradicional M-098 pintado por Rodrigo Canhedo"><b data-ed="Código">M-098</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-099-560.webp" data-full="assets/catalogo/M-099-1600.webp" width="560" height="388" alt="Flash tradicional M-099 pintado por Rodrigo Canhedo"><b data-ed="Código">M-099</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-100-560.webp" data-full="assets/catalogo/M-100-1600.webp" width="560" height="388" alt="Flash tradicional M-100 pintado por Rodrigo Canhedo"><b data-ed="Código">M-100</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-101-560.webp" data-full="assets/catalogo/M-101-1600.webp" width="560" height="396" alt="Flash tradicional M-101 pintado por Rodrigo Canhedo"><b data-ed="Código">M-101</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-102-560.webp" data-full="assets/catalogo/M-102-1600.webp" width="560" height="392" alt="Flash tradicional M-102 pintado por Rodrigo Canhedo"><b data-ed="Código">M-102</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-103-560.webp" data-full="assets/catalogo/M-103-1600.webp" width="560" height="396" alt="Flash tradicional M-103 pintado por Rodrigo Canhedo"><b data-ed="Código">M-103</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-104-560.webp" data-full="assets/catalogo/M-104-1600.webp" width="560" height="386" alt="Flash tradicional M-104 pintado por Rodrigo Canhedo"><b data-ed="Código">M-104</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-105-560.webp" data-full="assets/catalogo/M-105-1600.webp" width="560" height="392" alt="Flash tradicional M-105 pintado por Rodrigo Canhedo"><b data-ed="Código">M-105</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-106-560.webp" data-full="assets/catalogo/M-106-1600.webp" width="560" height="392" alt="Flash tradicional M-106 pintado por Rodrigo Canhedo"><b data-ed="Código">M-106</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-107-560.webp" data-full="assets/catalogo/M-107-1600.webp" width="560" height="395" alt="Flash tradicional M-107 pintado por Rodrigo Canhedo"><b data-ed="Código">M-107</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-108-560.webp" data-full="assets/catalogo/M-108-1600.webp" width="560" height="396" alt="Flash tradicional M-108 pintado por Rodrigo Canhedo"><b data-ed="Código">M-108</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-109-560.webp" data-full="assets/catalogo/M-109-1600.webp" width="560" height="393" alt="Flash tradicional M-109 pintado por Rodrigo Canhedo"><b data-ed="Código">M-109</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-110-560.webp" data-full="assets/catalogo/M-110-1600.webp" width="560" height="400" alt="Flash tradicional M-110 pintado por Rodrigo Canhedo"><b data-ed="Código">M-110</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-111-560.webp" data-full="assets/catalogo/M-111-1600.webp" width="560" height="392" alt="Flash tradicional M-111 pintado por Rodrigo Canhedo"><b data-ed="Código">M-111</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-112-560.webp" data-full="assets/catalogo/M-112-1600.webp" width="560" height="388" alt="Flash tradicional M-112 pintado por Rodrigo Canhedo"><b data-ed="Código">M-112</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-113-560.webp" data-full="assets/catalogo/M-113-1600.webp" width="560" height="392" alt="Flash tradicional M-113 pintado por Rodrigo Canhedo"><b data-ed="Código">M-113</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-114-560.webp" data-full="assets/catalogo/M-114-1600.webp" width="560" height="373" alt="Flash tradicional M-114 pintado por Rodrigo Canhedo"><b data-ed="Código">M-114</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-115-560.webp" data-full="assets/catalogo/M-115-1600.webp" width="560" height="367" alt="Flash tradicional M-115 pintado por Rodrigo Canhedo"><b data-ed="Código">M-115</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-116-560.webp" data-full="assets/catalogo/M-116-1600.webp" width="560" height="392" alt="Flash tradicional M-116 pintado por Rodrigo Canhedo"><b data-ed="Código">M-116</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-117-560.webp" data-full="assets/catalogo/M-117-1600.webp" width="560" height="412" alt="Flash tradicional M-117 pintado por Rodrigo Canhedo"><b data-ed="Código">M-117</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-118-560.webp" data-full="assets/catalogo/M-118-1600.webp" width="560" height="395" alt="Flash tradicional M-118 pintado por Rodrigo Canhedo"><b data-ed="Código">M-118</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-119-560.webp" data-full="assets/catalogo/M-119-1600.webp" width="560" height="400" alt="Flash tradicional M-119 pintado por Rodrigo Canhedo"><b data-ed="Código">M-119</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-120-560.webp" data-full="assets/catalogo/M-120-1600.webp" width="560" height="392" alt="Flash tradicional M-120 pintado por Rodrigo Canhedo"><b data-ed="Código">M-120</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-121-560.webp" data-full="assets/catalogo/M-121-1600.webp" width="560" height="420" alt="Flash tradicional M-121 pintado por Rodrigo Canhedo"><b data-ed="Código">M-121</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-122-560.webp" data-full="assets/catalogo/M-122-1600.webp" width="560" height="420" alt="Flash tradicional M-122 pintado por Rodrigo Canhedo"><b data-ed="Código">M-122</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-123-560.webp" data-full="assets/catalogo/M-123-1600.webp" width="560" height="420" alt="Flash tradicional M-123 pintado por Rodrigo Canhedo"><b data-ed="Código">M-123</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-124-560.webp" data-full="assets/catalogo/M-124-1600.webp" width="560" height="420" alt="Flash tradicional M-124 pintado por Rodrigo Canhedo"><b data-ed="Código">M-124</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-125-560.webp" data-full="assets/catalogo/M-125-1600.webp" width="560" height="420" alt="Flash tradicional M-125 pintado por Rodrigo Canhedo"><b data-ed="Código">M-125</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-126-560.webp" data-full="assets/catalogo/M-126-1600.webp" width="560" height="420" alt="Flash tradicional M-126 pintado por Rodrigo Canhedo"><b data-ed="Código">M-126</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-127-560.webp" data-full="assets/catalogo/M-127-1600.webp" width="560" height="420" alt="Flash tradicional M-127 pintado por Rodrigo Canhedo"><b data-ed="Código">M-127</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-128-560.webp" data-full="assets/catalogo/M-128-1600.webp" width="560" height="420" alt="Flash tradicional M-128 pintado por Rodrigo Canhedo"><b data-ed="Código">M-128</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/M-129-560.webp" data-full="assets/catalogo/M-129-1600.webp" width="560" height="420" alt="Flash tradicional M-129 pintado por Rodrigo Canhedo"><b data-ed="Código">M-129</b></figure>
+      </div>
+    </div>
+    <div data-ed-secao="Catálogo: digitais" data-pasta-flashes="digital">
+      <p data-ed="Frase da pasta">Desenhos pintados no digital.</p>
+      <div data-ed-lista="Flashes" data-ed-alt="Flash tradicional {Código} pintado por Rodrigo Canhedo">
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-001-560.webp" data-full="assets/catalogo/D-001-1600.webp" width="560" height="396" alt="Flash tradicional D-001 pintado por Rodrigo Canhedo"><b data-ed="Código">D-001</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-002-560.webp" data-full="assets/catalogo/D-002-1600.webp" width="560" height="396" alt="Flash tradicional D-002 pintado por Rodrigo Canhedo"><b data-ed="Código">D-002</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-003-560.webp" data-full="assets/catalogo/D-003-1600.webp" width="560" height="996" alt="Flash tradicional D-003 pintado por Rodrigo Canhedo"><b data-ed="Código">D-003</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-004-560.webp" data-full="assets/catalogo/D-004-1600.webp" width="560" height="996" alt="Flash tradicional D-004 pintado por Rodrigo Canhedo"><b data-ed="Código">D-004</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-005-560.webp" data-full="assets/catalogo/D-005-1600.webp" width="560" height="700" alt="Flash tradicional D-005 pintado por Rodrigo Canhedo"><b data-ed="Código">D-005</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-006-560.webp" data-full="assets/catalogo/D-006-1600.webp" width="560" height="396" alt="Flash tradicional D-006 pintado por Rodrigo Canhedo"><b data-ed="Código">D-006</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-007-560.webp" data-full="assets/catalogo/D-007-1600.webp" width="560" height="396" alt="Flash tradicional D-007 pintado por Rodrigo Canhedo"><b data-ed="Código">D-007</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-008-560.webp" data-full="assets/catalogo/D-008-1600.webp" width="560" height="996" alt="Flash tradicional D-008 pintado por Rodrigo Canhedo"><b data-ed="Código">D-008</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-009-560.webp" data-full="assets/catalogo/D-009-1600.webp" width="560" height="700" alt="Flash tradicional D-009 pintado por Rodrigo Canhedo"><b data-ed="Código">D-009</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-010-560.webp" data-full="assets/catalogo/D-010-1600.webp" width="560" height="996" alt="Flash tradicional D-010 pintado por Rodrigo Canhedo"><b data-ed="Código">D-010</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-011-560.webp" data-full="assets/catalogo/D-011-1600.webp" width="560" height="996" alt="Flash tradicional D-011 pintado por Rodrigo Canhedo"><b data-ed="Código">D-011</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-012-560.webp" data-full="assets/catalogo/D-012-1600.webp" width="560" height="700" alt="Flash tradicional D-012 pintado por Rodrigo Canhedo"><b data-ed="Código">D-012</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-013-560.webp" data-full="assets/catalogo/D-013-1600.webp" width="560" height="396" alt="Flash tradicional D-013 pintado por Rodrigo Canhedo"><b data-ed="Código">D-013</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-014-560.webp" data-full="assets/catalogo/D-014-1600.webp" width="560" height="996" alt="Flash tradicional D-014 pintado por Rodrigo Canhedo"><b data-ed="Código">D-014</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-015-560.webp" data-full="assets/catalogo/D-015-1600.webp" width="560" height="700" alt="Flash tradicional D-015 pintado por Rodrigo Canhedo"><b data-ed="Código">D-015</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-016-560.webp" data-full="assets/catalogo/D-016-1600.webp" width="560" height="996" alt="Flash tradicional D-016 pintado por Rodrigo Canhedo"><b data-ed="Código">D-016</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-017-560.webp" data-full="assets/catalogo/D-017-1600.webp" width="560" height="996" alt="Flash tradicional D-017 pintado por Rodrigo Canhedo"><b data-ed="Código">D-017</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-018-560.webp" data-full="assets/catalogo/D-018-1600.webp" width="560" height="700" alt="Flash tradicional D-018 pintado por Rodrigo Canhedo"><b data-ed="Código">D-018</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-019-560.webp" data-full="assets/catalogo/D-019-1600.webp" width="560" height="996" alt="Flash tradicional D-019 pintado por Rodrigo Canhedo"><b data-ed="Código">D-019</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-020-560.webp" data-full="assets/catalogo/D-020-1600.webp" width="560" height="996" alt="Flash tradicional D-020 pintado por Rodrigo Canhedo"><b data-ed="Código">D-020</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-021-560.webp" data-full="assets/catalogo/D-021-1600.webp" width="560" height="996" alt="Flash tradicional D-021 pintado por Rodrigo Canhedo"><b data-ed="Código">D-021</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-022-560.webp" data-full="assets/catalogo/D-022-1600.webp" width="560" height="996" alt="Flash tradicional D-022 pintado por Rodrigo Canhedo"><b data-ed="Código">D-022</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-023-560.webp" data-full="assets/catalogo/D-023-1600.webp" width="560" height="996" alt="Flash tradicional D-023 pintado por Rodrigo Canhedo"><b data-ed="Código">D-023</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-024-560.webp" data-full="assets/catalogo/D-024-1600.webp" width="560" height="996" alt="Flash tradicional D-024 pintado por Rodrigo Canhedo"><b data-ed="Código">D-024</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-025-560.webp" data-full="assets/catalogo/D-025-1600.webp" width="560" height="996" alt="Flash tradicional D-025 pintado por Rodrigo Canhedo"><b data-ed="Código">D-025</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-026-560.webp" data-full="assets/catalogo/D-026-1600.webp" width="560" height="396" alt="Flash tradicional D-026 pintado por Rodrigo Canhedo"><b data-ed="Código">D-026</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-027-560.webp" data-full="assets/catalogo/D-027-1600.webp" width="560" height="996" alt="Flash tradicional D-027 pintado por Rodrigo Canhedo"><b data-ed="Código">D-027</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-028-560.webp" data-full="assets/catalogo/D-028-1600.webp" width="560" height="396" alt="Flash tradicional D-028 pintado por Rodrigo Canhedo"><b data-ed="Código">D-028</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-029-560.webp" data-full="assets/catalogo/D-029-1600.webp" width="560" height="996" alt="Flash tradicional D-029 pintado por Rodrigo Canhedo"><b data-ed="Código">D-029</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-030-560.webp" data-full="assets/catalogo/D-030-1600.webp" width="560" height="996" alt="Flash tradicional D-030 pintado por Rodrigo Canhedo"><b data-ed="Código">D-030</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-031-560.webp" data-full="assets/catalogo/D-031-1600.webp" width="560" height="996" alt="Flash tradicional D-031 pintado por Rodrigo Canhedo"><b data-ed="Código">D-031</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-032-560.webp" data-full="assets/catalogo/D-032-1600.webp" width="560" height="396" alt="Flash tradicional D-032 pintado por Rodrigo Canhedo"><b data-ed="Código">D-032</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-033-560.webp" data-full="assets/catalogo/D-033-1600.webp" width="560" height="996" alt="Flash tradicional D-033 pintado por Rodrigo Canhedo"><b data-ed="Código">D-033</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-034-560.webp" data-full="assets/catalogo/D-034-1600.webp" width="560" height="700" alt="Flash tradicional D-034 pintado por Rodrigo Canhedo"><b data-ed="Código">D-034</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-035-560.webp" data-full="assets/catalogo/D-035-1600.webp" width="560" height="996" alt="Flash tradicional D-035 pintado por Rodrigo Canhedo"><b data-ed="Código">D-035</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-036-560.webp" data-full="assets/catalogo/D-036-1600.webp" width="560" height="996" alt="Flash tradicional D-036 pintado por Rodrigo Canhedo"><b data-ed="Código">D-036</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-037-560.webp" data-full="assets/catalogo/D-037-1600.webp" width="560" height="996" alt="Flash tradicional D-037 pintado por Rodrigo Canhedo"><b data-ed="Código">D-037</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-038-560.webp" data-full="assets/catalogo/D-038-1600.webp" width="560" height="996" alt="Flash tradicional D-038 pintado por Rodrigo Canhedo"><b data-ed="Código">D-038</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-039-560.webp" data-full="assets/catalogo/D-039-1600.webp" width="560" height="996" alt="Flash tradicional D-039 pintado por Rodrigo Canhedo"><b data-ed="Código">D-039</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-040-560.webp" data-full="assets/catalogo/D-040-1600.webp" width="560" height="996" alt="Flash tradicional D-040 pintado por Rodrigo Canhedo"><b data-ed="Código">D-040</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-041-560.webp" data-full="assets/catalogo/D-041-1600.webp" width="560" height="700" alt="Flash tradicional D-041 pintado por Rodrigo Canhedo"><b data-ed="Código">D-041</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-042-560.webp" data-full="assets/catalogo/D-042-1600.webp" width="560" height="996" alt="Flash tradicional D-042 pintado por Rodrigo Canhedo"><b data-ed="Código">D-042</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-043-560.webp" data-full="assets/catalogo/D-043-1600.webp" width="560" height="996" alt="Flash tradicional D-043 pintado por Rodrigo Canhedo"><b data-ed="Código">D-043</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-044-560.webp" data-full="assets/catalogo/D-044-1600.webp" width="560" height="396" alt="Flash tradicional D-044 pintado por Rodrigo Canhedo"><b data-ed="Código">D-044</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-045-560.webp" data-full="assets/catalogo/D-045-1600.webp" width="560" height="996" alt="Flash tradicional D-045 pintado por Rodrigo Canhedo"><b data-ed="Código">D-045</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-046-560.webp" data-full="assets/catalogo/D-046-1600.webp" width="560" height="996" alt="Flash tradicional D-046 pintado por Rodrigo Canhedo"><b data-ed="Código">D-046</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-047-560.webp" data-full="assets/catalogo/D-047-1600.webp" width="560" height="996" alt="Flash tradicional D-047 pintado por Rodrigo Canhedo"><b data-ed="Código">D-047</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-048-560.webp" data-full="assets/catalogo/D-048-1600.webp" width="560" height="996" alt="Flash tradicional D-048 pintado por Rodrigo Canhedo"><b data-ed="Código">D-048</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-049-560.webp" data-full="assets/catalogo/D-049-1600.webp" width="560" height="996" alt="Flash tradicional D-049 pintado por Rodrigo Canhedo"><b data-ed="Código">D-049</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-050-560.webp" data-full="assets/catalogo/D-050-1600.webp" width="560" height="700" alt="Flash tradicional D-050 pintado por Rodrigo Canhedo"><b data-ed="Código">D-050</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-051-560.webp" data-full="assets/catalogo/D-051-1600.webp" width="560" height="700" alt="Flash tradicional D-051 pintado por Rodrigo Canhedo"><b data-ed="Código">D-051</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-052-560.webp" data-full="assets/catalogo/D-052-1600.webp" width="560" height="996" alt="Flash tradicional D-052 pintado por Rodrigo Canhedo"><b data-ed="Código">D-052</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-053-560.webp" data-full="assets/catalogo/D-053-1600.webp" width="560" height="996" alt="Flash tradicional D-053 pintado por Rodrigo Canhedo"><b data-ed="Código">D-053</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-054-560.webp" data-full="assets/catalogo/D-054-1600.webp" width="560" height="996" alt="Flash tradicional D-054 pintado por Rodrigo Canhedo"><b data-ed="Código">D-054</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-055-560.webp" data-full="assets/catalogo/D-055-1600.webp" width="560" height="996" alt="Flash tradicional D-055 pintado por Rodrigo Canhedo"><b data-ed="Código">D-055</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-056-560.webp" data-full="assets/catalogo/D-056-1600.webp" width="560" height="996" alt="Flash tradicional D-056 pintado por Rodrigo Canhedo"><b data-ed="Código">D-056</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-057-560.webp" data-full="assets/catalogo/D-057-1600.webp" width="560" height="996" alt="Flash tradicional D-057 pintado por Rodrigo Canhedo"><b data-ed="Código">D-057</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-058-560.webp" data-full="assets/catalogo/D-058-1600.webp" width="560" height="996" alt="Flash tradicional D-058 pintado por Rodrigo Canhedo"><b data-ed="Código">D-058</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-059-560.webp" data-full="assets/catalogo/D-059-1600.webp" width="560" height="996" alt="Flash tradicional D-059 pintado por Rodrigo Canhedo"><b data-ed="Código">D-059</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-060-560.webp" data-full="assets/catalogo/D-060-1600.webp" width="560" height="996" alt="Flash tradicional D-060 pintado por Rodrigo Canhedo"><b data-ed="Código">D-060</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-061-560.webp" data-full="assets/catalogo/D-061-1600.webp" width="560" height="996" alt="Flash tradicional D-061 pintado por Rodrigo Canhedo"><b data-ed="Código">D-061</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-062-560.webp" data-full="assets/catalogo/D-062-1600.webp" width="560" height="996" alt="Flash tradicional D-062 pintado por Rodrigo Canhedo"><b data-ed="Código">D-062</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-063-560.webp" data-full="assets/catalogo/D-063-1600.webp" width="560" height="996" alt="Flash tradicional D-063 pintado por Rodrigo Canhedo"><b data-ed="Código">D-063</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-064-560.webp" data-full="assets/catalogo/D-064-1600.webp" width="560" height="996" alt="Flash tradicional D-064 pintado por Rodrigo Canhedo"><b data-ed="Código">D-064</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-065-560.webp" data-full="assets/catalogo/D-065-1600.webp" width="560" height="700" alt="Flash tradicional D-065 pintado por Rodrigo Canhedo"><b data-ed="Código">D-065</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-066-560.webp" data-full="assets/catalogo/D-066-1600.webp" width="560" height="700" alt="Flash tradicional D-066 pintado por Rodrigo Canhedo"><b data-ed="Código">D-066</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-067-560.webp" data-full="assets/catalogo/D-067-1600.webp" width="560" height="996" alt="Flash tradicional D-067 pintado por Rodrigo Canhedo"><b data-ed="Código">D-067</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-068-560.webp" data-full="assets/catalogo/D-068-1600.webp" width="560" height="996" alt="Flash tradicional D-068 pintado por Rodrigo Canhedo"><b data-ed="Código">D-068</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-069-560.webp" data-full="assets/catalogo/D-069-1600.webp" width="560" height="396" alt="Flash tradicional D-069 pintado por Rodrigo Canhedo"><b data-ed="Código">D-069</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-070-560.webp" data-full="assets/catalogo/D-070-1600.webp" width="560" height="996" alt="Flash tradicional D-070 pintado por Rodrigo Canhedo"><b data-ed="Código">D-070</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-071-560.webp" data-full="assets/catalogo/D-071-1600.webp" width="560" height="996" alt="Flash tradicional D-071 pintado por Rodrigo Canhedo"><b data-ed="Código">D-071</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-072-560.webp" data-full="assets/catalogo/D-072-1600.webp" width="560" height="996" alt="Flash tradicional D-072 pintado por Rodrigo Canhedo"><b data-ed="Código">D-072</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-073-560.webp" data-full="assets/catalogo/D-073-1600.webp" width="560" height="996" alt="Flash tradicional D-073 pintado por Rodrigo Canhedo"><b data-ed="Código">D-073</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-074-560.webp" data-full="assets/catalogo/D-074-1600.webp" width="560" height="996" alt="Flash tradicional D-074 pintado por Rodrigo Canhedo"><b data-ed="Código">D-074</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-075-560.webp" data-full="assets/catalogo/D-075-1600.webp" width="560" height="996" alt="Flash tradicional D-075 pintado por Rodrigo Canhedo"><b data-ed="Código">D-075</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-076-560.webp" data-full="assets/catalogo/D-076-1600.webp" width="560" height="700" alt="Flash tradicional D-076 pintado por Rodrigo Canhedo"><b data-ed="Código">D-076</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-077-560.webp" data-full="assets/catalogo/D-077-1600.webp" width="560" height="700" alt="Flash tradicional D-077 pintado por Rodrigo Canhedo"><b data-ed="Código">D-077</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-078-560.webp" data-full="assets/catalogo/D-078-1600.webp" width="560" height="700" alt="Flash tradicional D-078 pintado por Rodrigo Canhedo"><b data-ed="Código">D-078</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-079-560.webp" data-full="assets/catalogo/D-079-1600.webp" width="560" height="700" alt="Flash tradicional D-079 pintado por Rodrigo Canhedo"><b data-ed="Código">D-079</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-080-560.webp" data-full="assets/catalogo/D-080-1600.webp" width="560" height="996" alt="Flash tradicional D-080 pintado por Rodrigo Canhedo"><b data-ed="Código">D-080</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-081-560.webp" data-full="assets/catalogo/D-081-1600.webp" width="560" height="996" alt="Flash tradicional D-081 pintado por Rodrigo Canhedo"><b data-ed="Código">D-081</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-082-560.webp" data-full="assets/catalogo/D-082-1600.webp" width="560" height="996" alt="Flash tradicional D-082 pintado por Rodrigo Canhedo"><b data-ed="Código">D-082</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-083-560.webp" data-full="assets/catalogo/D-083-1600.webp" width="560" height="396" alt="Flash tradicional D-083 pintado por Rodrigo Canhedo"><b data-ed="Código">D-083</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-084-560.webp" data-full="assets/catalogo/D-084-1600.webp" width="560" height="396" alt="Flash tradicional D-084 pintado por Rodrigo Canhedo"><b data-ed="Código">D-084</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-085-560.webp" data-full="assets/catalogo/D-085-1600.webp" width="560" height="996" alt="Flash tradicional D-085 pintado por Rodrigo Canhedo"><b data-ed="Código">D-085</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-086-560.webp" data-full="assets/catalogo/D-086-1600.webp" width="560" height="996" alt="Flash tradicional D-086 pintado por Rodrigo Canhedo"><b data-ed="Código">D-086</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-087-560.webp" data-full="assets/catalogo/D-087-1600.webp" width="560" height="996" alt="Flash tradicional D-087 pintado por Rodrigo Canhedo"><b data-ed="Código">D-087</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-088-560.webp" data-full="assets/catalogo/D-088-1600.webp" width="560" height="996" alt="Flash tradicional D-088 pintado por Rodrigo Canhedo"><b data-ed="Código">D-088</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-089-560.webp" data-full="assets/catalogo/D-089-1600.webp" width="560" height="996" alt="Flash tradicional D-089 pintado por Rodrigo Canhedo"><b data-ed="Código">D-089</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-090-560.webp" data-full="assets/catalogo/D-090-1600.webp" width="560" height="996" alt="Flash tradicional D-090 pintado por Rodrigo Canhedo"><b data-ed="Código">D-090</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-091-560.webp" data-full="assets/catalogo/D-091-1600.webp" width="560" height="996" alt="Flash tradicional D-091 pintado por Rodrigo Canhedo"><b data-ed="Código">D-091</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-092-560.webp" data-full="assets/catalogo/D-092-1600.webp" width="560" height="996" alt="Flash tradicional D-092 pintado por Rodrigo Canhedo"><b data-ed="Código">D-092</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-093-560.webp" data-full="assets/catalogo/D-093-1600.webp" width="560" height="996" alt="Flash tradicional D-093 pintado por Rodrigo Canhedo"><b data-ed="Código">D-093</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-094-560.webp" data-full="assets/catalogo/D-094-1600.webp" width="560" height="996" alt="Flash tradicional D-094 pintado por Rodrigo Canhedo"><b data-ed="Código">D-094</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-095-560.webp" data-full="assets/catalogo/D-095-1600.webp" width="560" height="996" alt="Flash tradicional D-095 pintado por Rodrigo Canhedo"><b data-ed="Código">D-095</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-096-560.webp" data-full="assets/catalogo/D-096-1600.webp" width="560" height="996" alt="Flash tradicional D-096 pintado por Rodrigo Canhedo"><b data-ed="Código">D-096</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-097-560.webp" data-full="assets/catalogo/D-097-1600.webp" width="560" height="996" alt="Flash tradicional D-097 pintado por Rodrigo Canhedo"><b data-ed="Código">D-097</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-098-560.webp" data-full="assets/catalogo/D-098-1600.webp" width="560" height="996" alt="Flash tradicional D-098 pintado por Rodrigo Canhedo"><b data-ed="Código">D-098</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-099-560.webp" data-full="assets/catalogo/D-099-1600.webp" width="560" height="996" alt="Flash tradicional D-099 pintado por Rodrigo Canhedo"><b data-ed="Código">D-099</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-100-560.webp" data-full="assets/catalogo/D-100-1600.webp" width="560" height="996" alt="Flash tradicional D-100 pintado por Rodrigo Canhedo"><b data-ed="Código">D-100</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-101-560.webp" data-full="assets/catalogo/D-101-1600.webp" width="560" height="996" alt="Flash tradicional D-101 pintado por Rodrigo Canhedo"><b data-ed="Código">D-101</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-102-560.webp" data-full="assets/catalogo/D-102-1600.webp" width="560" height="996" alt="Flash tradicional D-102 pintado por Rodrigo Canhedo"><b data-ed="Código">D-102</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-103-560.webp" data-full="assets/catalogo/D-103-1600.webp" width="560" height="996" alt="Flash tradicional D-103 pintado por Rodrigo Canhedo"><b data-ed="Código">D-103</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-104-560.webp" data-full="assets/catalogo/D-104-1600.webp" width="560" height="996" alt="Flash tradicional D-104 pintado por Rodrigo Canhedo"><b data-ed="Código">D-104</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-105-560.webp" data-full="assets/catalogo/D-105-1600.webp" width="560" height="996" alt="Flash tradicional D-105 pintado por Rodrigo Canhedo"><b data-ed="Código">D-105</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-106-560.webp" data-full="assets/catalogo/D-106-1600.webp" width="560" height="996" alt="Flash tradicional D-106 pintado por Rodrigo Canhedo"><b data-ed="Código">D-106</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-107-560.webp" data-full="assets/catalogo/D-107-1600.webp" width="560" height="996" alt="Flash tradicional D-107 pintado por Rodrigo Canhedo"><b data-ed="Código">D-107</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-108-560.webp" data-full="assets/catalogo/D-108-1600.webp" width="560" height="996" alt="Flash tradicional D-108 pintado por Rodrigo Canhedo"><b data-ed="Código">D-108</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-109-560.webp" data-full="assets/catalogo/D-109-1600.webp" width="560" height="996" alt="Flash tradicional D-109 pintado por Rodrigo Canhedo"><b data-ed="Código">D-109</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-110-560.webp" data-full="assets/catalogo/D-110-1600.webp" width="560" height="996" alt="Flash tradicional D-110 pintado por Rodrigo Canhedo"><b data-ed="Código">D-110</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-111-560.webp" data-full="assets/catalogo/D-111-1600.webp" width="560" height="996" alt="Flash tradicional D-111 pintado por Rodrigo Canhedo"><b data-ed="Código">D-111</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-112-560.webp" data-full="assets/catalogo/D-112-1600.webp" width="560" height="996" alt="Flash tradicional D-112 pintado por Rodrigo Canhedo"><b data-ed="Código">D-112</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-113-560.webp" data-full="assets/catalogo/D-113-1600.webp" width="560" height="996" alt="Flash tradicional D-113 pintado por Rodrigo Canhedo"><b data-ed="Código">D-113</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-114-560.webp" data-full="assets/catalogo/D-114-1600.webp" width="560" height="996" alt="Flash tradicional D-114 pintado por Rodrigo Canhedo"><b data-ed="Código">D-114</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-115-560.webp" data-full="assets/catalogo/D-115-1600.webp" width="560" height="996" alt="Flash tradicional D-115 pintado por Rodrigo Canhedo"><b data-ed="Código">D-115</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/D-116-560.webp" data-full="assets/catalogo/D-116-1600.webp" width="560" height="996" alt="Flash tradicional D-116 pintado por Rodrigo Canhedo"><b data-ed="Código">D-116</b></figure>
+      </div>
+    </div>
+    <div data-ed-secao="Catálogo: flashinhos" data-pasta-flashes="flashinhos">
+      <p data-ed="Frase da pasta">Desenhos com aproximadamente 6 cm, bons pra preencher espacinhos.</p>
+      <div data-ed-lista="Flashes" data-ed-alt="Flash tradicional {Código} pintado por Rodrigo Canhedo">
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/P-001-560.webp" data-full="assets/catalogo/P-001-1600.webp" width="560" height="1102" alt="Flash tradicional P-001 pintado por Rodrigo Canhedo"><b data-ed="Código">P-001</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/P-002-560.webp" data-full="assets/catalogo/P-002-1600.webp" width="560" height="1102" alt="Flash tradicional P-002 pintado por Rodrigo Canhedo"><b data-ed="Código">P-002</b></figure>
+        <figure><img data-ed="Foto do flash" data-ed-livre loading="lazy" src="assets/catalogo/P-003-560.webp" data-full="assets/catalogo/P-003-1600.webp" width="560" height="1102" alt="Flash tradicional P-003 pintado por Rodrigo Canhedo"><b data-ed="Código">P-003</b></figure>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="secao papel" id="papel-pele" data-ed-secao="Do papel pra pele">
   <div class="cab">
-    <p class="faixa revela"><span>Do papel pra pele</span></p>
+    <p class="faixa revela"><span data-ed="Frase pequena acima do título">Do papel pra pele</span></p>
     <h2 class="titulo revela" data-ed="Título">Escolheu, tatuou</h2>
-    <p class="cab-txt revela">Aqui você consegue ter uma ideia de como ficam os flashes quando vão pra pele.<br><strong class="destaque">Toque numa tatuagem pra ver o flash pintado.</strong></p>
+    <p class="cab-txt revela" data-ed="Texto">Aqui você consegue ter uma ideia de como ficam os flashes quando vão pra pele.<br><strong class="destaque">Toque numa tatuagem pra ver o flash pintado.</strong></p>
   </div>
   <div class="pares" id="pares" data-ed-lista="Pares (tatuagem e flash)" data-ed-alt="Tatuagem de {Nome}">
 <!--PARES-->
@@ -203,7 +469,7 @@
 
 <section class="secao tinta" id="tatuagens" data-ed-secao="Tatuagens">
   <div class="cab">
-    <p class="faixa revela"><span>Portfólio</span></p>
+    <p class="faixa revela"><span data-ed="Frase pequena acima do título">Portfólio</span></p>
     <h2 class="titulo claro revela" data-ed="Título">Tatuagens</h2>
     <p class="cab-txt revela" data-ed="Texto">Flashes do catálogo, desenhos exclusivos e tatuagens cicatrizadas feitas no Space Monkey e nas viagens.</p>
   </div>
@@ -240,10 +506,10 @@
 
 <section class="secao papel" id="servicos" data-ed-secao="Serviços">
   <div class="cab">
-    <p class="faixa revela"><span>Como posso te tatuar</span></p>
+    <p class="faixa revela"><span data-ed="Frase pequena acima do título">Como posso te tatuar</span></p>
     <h2 class="titulo revela" data-ed="Título">Do flash ao fechamento</h2>
   </div>
-  <div class="servicos">
+  <div class="servicos" data-ed-lista="Serviços">
     <article class="serv revela">
       <span class="serv-n">I</span>
       <h3 data-ed="Serviço">Flash do catálogo</h3>
@@ -282,13 +548,13 @@
 
 <section class="secao parede" id="loja" data-ed-secao="Loja">
   <div class="cab">
-    <p class="faixa revela"><span>Lojinha</span></p>
+    <p class="faixa revela"><span data-ed="Frase pequena acima do título">Lojinha</span></p>
     <h2 class="titulo claro revela" data-ed="Título">Pra enfeitar sua vida</h2>
     <p class="cab-txt revela" data-ed="Texto">Também tenho alguns merchs à venda: pinturas originais, prints e ímãs de geladeira. E todos os meus flashes pintados à mão do catálogo estão à venda.</p>
   </div>
-  <div class="loja">
+  <div class="loja" data-ed-lista="Produtos">
     <article class="item item-prints revela">
-      <div class="prints" data-ed-lista="Prints (fotos)" data-ed-alt="Print A3: {Nome}">
+      <div class="prints" data-ed-lista="Prints (fotos)" data-ed-alt="Print A3: {Legenda}">
         <figure><img data-ed="Foto" src="assets/merch/000-720.webp" alt="Print A3 da pantera de asa sobre teia vermelha" width="640" height="740" data-zoom><figcaption data-ed="Legenda">Pantera de asa</figcaption></figure>
         <figure><img data-ed="Foto" src="assets/merch/002-720.webp" alt="Print A3 de molduras com pin-ups e caveiras" width="640" height="740" data-zoom><figcaption data-ed="Legenda">Moldura</figcaption></figure>
         <figure><img data-ed="Foto" src="assets/merch/003-720.webp" alt="Print A3 de cobra com rosa e borboleta" width="640" height="740" data-zoom><figcaption data-ed="Legenda">Cobra e borboleta</figcaption></figure>
@@ -297,7 +563,7 @@
         <h3 data-ed="Produto">Prints A3</h3>
         <p data-ed="Descrição">29,7 × 42 cm, papel couché 250 g.</p>
         <p class="preco"><span data-ed="Preço">R$ 40</span> <small data-ed="Detalhe do preço">cada, + frete</small></p>
-        <a class="btn btn-claro btn-p" data-pedido="um print A3" href="#"><span>Pedir um print</span></a>
+        <a class="btn btn-claro btn-p" data-pedido href="#"><span>Pedir um print</span></a>
       </div>
     </article>
     <article class="item item-larga revela">
@@ -306,7 +572,7 @@
         <h3 data-ed="Produto">Pintura original A5</h3>
         <p data-ed="Descrição">14,8 × 21 cm, papel canson. Me mande mensagem pra consultar as pinturas disponíveis.</p>
         <p class="preco"><span data-ed="Preço">R$ 60</span> <small data-ed="Detalhe do preço">+ frete</small></p>
-        <a class="btn btn-claro btn-p" data-pedido="uma pintura original A5. Quais estão disponíveis?" href="#"><span>Consultar</span></a>
+        <a class="btn btn-claro btn-p" data-pedido href="#"><span>Consultar</span></a>
       </div>
     </article>
     <article class="item item-larga revela">
@@ -315,7 +581,7 @@
         <h3 data-ed="Produto">Ímã Flash Magnético</h3>
         <p data-ed="Descrição">Pintado à mão, 6 × 6 cm. Me mande mensagem pra consultar os ímãs disponíveis.</p>
         <p class="preco"><span data-ed="Preço">R$ 30</span> <small data-ed="Detalhe do preço">a partir de 3, R$ 25 cada</small></p>
-        <a class="btn btn-claro btn-p" data-pedido="ímãs Flash Magnético. Quais estão disponíveis?" href="#"><span>Consultar</span></a>
+        <a class="btn btn-claro btn-p" data-pedido href="#"><span>Consultar</span></a>
       </div>
     </article>
   </div>
@@ -323,20 +589,20 @@
 
 <section class="secao tinta" id="viagens" data-ed-secao="Viagens">
   <div class="cab">
-    <p class="faixa revela"><span>Na estrada</span></p>
+    <p class="faixa revela"><span data-ed="Frase pequena acima do título">Na estrada</span></p>
     <h2 class="titulo claro revela" data-ed="Título">Não é de Brasília?</h2>
     <p class="cab-txt revela" data-ed="Texto">Eu adoro viajar pra tatuar e posso estar num estúdio perto de você. Deixe seus dados que eu te dou um salve quando for pra sua cidade.</p>
   </div>
   <div class="viagens">
     <div class="viagens-txt">
-      <h3 class="viagens-sub revela">Próximos destinos</h3>
+      <h3 class="viagens-sub revela" data-ed="Subtítulo">Próximos destinos</h3>
       <ul class="agenda revela" data-ed-lista="Próximos destinos">
         <li class="agenda-prox"><b data-ed="Cidade">Próximos guests</b><span data-ed="Datas">SP, RJ e BH</span><a class="etiqueta etiqueta-aberta" href="#ficha-viagem" data-ed="Etiqueta">Me avisa</a></li>
         <li><b data-ed="Cidade">Campinas</b><span data-ed="Datas">9 a 12 de março de 2025</span><em class="etiqueta" data-ed="Etiqueta">Encerrado</em></li>
         <li><b data-ed="Cidade">Sorocaba</b><span data-ed="Datas">13 a 17 de março de 2025</span><em class="etiqueta" data-ed="Etiqueta">Encerrado</em></li>
         <li><b data-ed="Cidade">São Paulo</b><span data-ed="Datas">18 a 21 de março de 2025</span><em class="etiqueta" data-ed="Etiqueta">Encerrado</em></li>
       </ul>
-      <h3 class="viagens-sub revela">Por onde já passei</h3>
+      <h3 class="viagens-sub revela" data-ed="Subtítulo">Por onde já passei</h3>
       <ul class="estrada revela" data-ed-lista="Por onde já passei">
         <li><strong data-ed="Lugar">Sorocaba Tattoo Expo</strong> <span data-ed="Detalhe">2022 e 2023</span></li>
         <li><strong data-ed="Lugar">Tattoo Rock Fest</strong> <span data-ed="Detalhe">convenção</span></li>
@@ -346,7 +612,7 @@
       </ul>
     </div>
     <form class="ficha revela" id="ficha-viagem" novalidate>
-      <h3>Me avisa quando vier pra cá</h3>
+      <h3 data-ed="Título da ficha">Me avisa quando vier pra cá</h3>
       <label><span>Seu nome</span><input name="entry.748665909" autocomplete="name" required></label>
       <label><span>Sua cidade e estado</span><input name="entry.589658164" autocomplete="address-level2" required placeholder="Ex.: Goiânia – GO"></label>
       <label><span>Seu WhatsApp com DDD</span><input name="entry.1687034137" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(00) 00000-0000"></label>
@@ -360,18 +626,18 @@
 
 <section class="secao papel" id="agendar" data-ed-secao="Como tatuar comigo">
   <div class="cab">
-    <p class="faixa revela"><span>Agenda sempre aberta</span></p>
-    <h2 class="titulo revela">Como tatuar comigo</h2>
+    <p class="faixa revela"><span data-ed="Frase pequena acima do título">Agenda sempre aberta</span></p>
+    <h2 class="titulo revela" data-ed="Título">Como tatuar comigo</h2>
   </div>
-  <ol class="passos">
+  <ol class="passos" data-ed-lista="Passos">
     <li class="revela"><span>1</span><h3 data-ed="Passo">Ideia</h3><p data-ed="Texto do passo">Me fala sua ideia ou escolha um flash do meu catálogo.</p></li>
     <li class="revela"><span>2</span><h3 data-ed="Passo">Me manda um oi</h3><p data-ed="Texto do passo">Pelo WhatsApp ou DM, e me fala qual desenho, qual tamanho e qual lugar do corpo você quer tatuar.</p></li>
     <li class="revela"><span>3</span><h3 data-ed="Passo">Orçamento</h3><p data-ed="Texto do passo">A gente troca uma ideia, eu te passo o orçamento e respondo as suas dúvidas.</p></li>
     <li class="revela"><span>4</span><h3 data-ed="Passo">Dia marcado</h3><p data-ed="Texto do passo">Você vem até o Space Monkey Tattoo e a gente faz a tattoo.</p></li>
   </ol>
   <form class="pedido revela" id="pedido" novalidate>
-    <h3>Monta seu pedido</h3>
-    <p class="pedido-intro">Preenche aqui que a mensagem já chega pronta pra mim.</p>
+    <h3 data-ed="Título do pedido">Monta seu pedido</h3>
+    <p class="pedido-intro" data-ed="Texto do pedido">Preenche aqui que a mensagem já chega pronta pra mim.</p>
     <fieldset class="pedido-tipo">
       <legend>O que você quer tatuar</legend>
       <label><input type="radio" name="tipo" value="flash" checked><span>Flash do catálogo</span></label>
@@ -426,6 +692,6 @@
 </div>
 
 <script src="assets/js/folha.js?v=1" defer></script>
-<script src="assets/js/canhedo.js?v=4" defer></script>
+<script src="assets/js/canhedo.js?v=5" defer></script>
 </body>
 </html>

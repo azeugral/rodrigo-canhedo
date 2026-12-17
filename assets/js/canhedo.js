@@ -134,28 +134,37 @@
 
   /* catálogo */
   const mural = $('#mural'), mais = $('#mais');
-  const NOTAS = {
-    maos: 'Folhas de flash pintadas à mão.',
-    digital: 'Desenhos pintados no digital.',
-    flashinhos: 'Desenhos com aproximadamente 6 cm, bons pra preencher espacinhos.'
-  };
   const PASSO = toque ? 12 : 16;
-  let catalogo = [], pasta = 'maos', mostrados = 0;
-  function cartao(f, i) {
+  const TIPOS = { maos: 'pintado à mão', digital: 'pintado no digital', flashinhos: 'flashinho' };
+  // as listas ficam no HTML (#flashes), editáveis no /admin
+  const pastas = {};
+  $$('[data-pasta-flashes]').forEach(d => {
+    const tipo = TIPOS[d.dataset.pastaFlashes];
+    pastas[d.dataset.pastaFlashes] = {
+      nota: ($('p', d) || {}).textContent || '',
+      itens: $$('figure', d).map(f => {
+        const img = $('img', f), cod = $('b', f).textContent.trim(), mini = img.getAttribute('src');
+        return { mini, src: img.dataset.full || mini, alt: img.alt, cod, leg: `Flash ${cod} · ${tipo}` };
+      })
+    };
+  });
+  let pasta = 'maos', mostrados = 0;
+  function cartao(f, i, n) {
     const b = document.createElement('button');
-    b.type = 'button'; b.className = 'flash'; b.style.setProperty('--i', i % PASSO);
-    b.dataset.cod = f.c;
-    b.setAttribute('aria-label', `Flash ${f.c}, ampliar`);
-    b.innerHTML = `<img src="assets/catalogo/${f.c}-560.webp" alt="Flash tradicional ${f.c} pintado por Rodrigo Canhedo" loading="lazy" decoding="async"><span class="flash-cod">${f.c}</span>`;
+    b.type = 'button'; b.className = 'flash'; b.style.setProperty('--i', n);
+    b.dataset.i = i;
+    b.setAttribute('aria-label', `Flash ${f.cod}, ampliar`);
+    const im = document.createElement('img'), c = document.createElement('span');
+    im.loading = 'lazy'; im.decoding = 'async'; im.alt = f.alt; im.src = f.mini;
+    c.className = 'flash-cod'; c.textContent = f.cod;
+    b.append(im, c);
     return b;
   }
   function render(reset) {
-    const itens = catalogo.filter(f => f.p === pasta);
-    if (reset) { mural.innerHTML = ''; mostrados = 0; mural.className = 'mural ' + pasta; }
-    const frag = document.createDocumentFragment();
-    const novos = itens.slice(mostrados, mostrados + PASSO).map((f, i) => cartao(f, i));
-    novos.forEach(n => frag.appendChild(n));
-    mural.appendChild(frag);
+    const { itens, nota } = pastas[pasta];
+    if (reset) { mural.innerHTML = ''; mostrados = 0; mural.className = 'mural ' + pasta; $('[data-nota-pasta]').textContent = nota; }
+    const novos = itens.slice(mostrados, mostrados + PASSO).map((f, n) => cartao(f, mostrados + n, n));
+    mural.append(...novos);
     novos.forEach(observar);
     mostrados += novos.length;
     mais.hidden = mostrados >= itens.length;
@@ -164,25 +173,26 @@
   $$('.abas button').forEach(b => b.addEventListener('click', () => {
     if (b.getAttribute('aria-selected') === 'true') return;
     $$('.abas button').forEach(x => x.setAttribute('aria-selected', x === b));
-    pasta = b.dataset.pasta; $('[data-nota-pasta]').textContent = NOTAS[pasta];
+    pasta = b.dataset.pasta;
     render(true);
   }));
   mais.addEventListener('click', () => render(false));
   mural.addEventListener('click', e => {
-    const b = e.target.closest('.flash'); if (!b) return;
-    const itens = catalogo.filter(f => f.p === pasta).map(f => ({ src: `assets/catalogo/${f.c}-1600.webp`, alt: `Flash ${f.c}`, leg: `Flash ${f.c} · ${pasta === 'maos' ? 'pintado à mão' : pasta === 'digital' ? 'pintado no digital' : 'flashinho'}`, cod: f.c }));
-    abrirLuz(itens, itens.findIndex(x => x.cod === b.dataset.cod));
+    const b = e.target.closest('.flash'); if (b) abrirLuz(pastas[pasta].itens, +b.dataset.i);
   });
-  fetch('assets/catalogo.json?v=1').then(r => r.json()).then(d => { catalogo = d; render(true); }).catch(() => {
-    mural.innerHTML = '<p class="abas-nota">Não foi possível carregar o catálogo agora. Veja no Pinterest.</p>';
-  });
+  render(true);
+
+  /* números dos serviços e dos passos acompanham a ordem da lista */
+  const ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+  $$('.serv-n').forEach((s, i) => { s.textContent = ROMANOS[i] || i + 1; });
+  $$('.passos > li > span').forEach((s, i) => { s.textContent = i + 1; });
 
   /* do papel pra pele */
   $$('.par').forEach(p => { const n = ($('.par-leg b', p) || {}).textContent || ''; p.setAttribute('aria-label', `${n}: alternar entre tatuagem e flash`); const fl = $('.par-papel', p); if (fl && n) fl.alt = `Flash de ${n.toLowerCase()} que deu origem à tatuagem`; });
   $$('.par').forEach(p => p.addEventListener('click', () => p.setAttribute('aria-pressed', p.getAttribute('aria-pressed') !== 'true')));
 
   /* loja: pedido pelo WhatsApp */
-  $$('[data-pedido]').forEach(a => { a.href = zapLink(`Oi Rodrigo! Vi no seu site e quero ${a.dataset.pedido}.`); a.target = '_blank'; a.rel = 'noopener'; });
+  $$('[data-pedido]').forEach(a => { a.href = zapLink(`Oi Rodrigo! Vi no seu site e tenho interesse em: ${$('h3', a.closest('.item')).textContent.trim()}. Ainda tem disponível?`); a.target = '_blank'; a.rel = 'noopener'; });
 
   /* ficha de viagem: envia para o Google Forms dele */
   const ficha = $('#ficha-viagem');

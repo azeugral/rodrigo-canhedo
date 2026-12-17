@@ -9,7 +9,7 @@ Publicado em: https://azeugral.github.io/rodrigo-canhedo/ (prévia com `noindex`
 - `index.html`: página única (hero com a folha sendo pintada, sobre, catálogo, do papel pra pele, tatuagens, serviços, loja, viagens, agendar).
 - `assets/js/folha.js`: shader WebGL do hero (esboço → traço preto → aguada de cor → troca de folha). `?p=0.5` congela a fase, `?folha=shader|video` força o modo.
 - `assets/hero/folha.mp4`: o mesmo shader gravado, usado no celular (toque ou largura < 900px).
-- `assets/catalogo.json`: catálogo vindo das pastas do Pinterest (M = pintados à mão, D = digitais, P = flashinhos).
+- Catálogo: os flashes ficam no `index.html`, em `#flashes` (3 listas: mãos, digitais, flashinhos), editáveis no /admin; o `canhedo.js` monta o mural a partir delas. O `assets/catalogo.json` é a lista antiga, sem uso no site.
 - `tools/`: scripts que geram tudo a partir de `_ref` (fora do repo):
   - `hero.py` gera os mapas de traço e cor;
   - `processar.py` gera as imagens, rodar sem `-I`;
@@ -44,4 +44,4 @@ Site por L R G Z · lrgz.com.br
 
 ## Painel do cliente (/admin)
 
-O Rodrigo edita textos e fotos em rodrigocanhedo.com.br/admin (Hub LRGZ, site `canhedo`). Antes de mexer no site: `git pull`, porque ele pode ter publicado. Não rodar `tools/montar.py` de novo: ele sobrescreve as tatuagens e os pares que o Rodrigo editou.
+O Rodrigo edita textos e fotos em rodrigocanhedo.com.br/admin (Hub LRGZ, site `canhedo`). Antes de mexer no site: `git pull`, porque ele pode ter publicado. Não rodar `tools/montar.py` de novo: ele sobrescreve as tatuagens e os pares que o Rodrigo editou. O catálogo também é editado por ele: `tools/processar.py` só gera imagens, não atualiza a lista do site.
